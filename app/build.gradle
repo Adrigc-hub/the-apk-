@@ -14,3 +14,6 @@ android {
         versionName "1.0"
     }
 }
+plugins {
+    id 'com.android.application' version '8.2.2' apply false
+}
